@@ -75,7 +75,7 @@ begin
   writeln('Total akhir setelah potongan     : Rp', total);
 
 
-  if (member = 'ya') or (member = 'Y') then
+  if (member = 'ya') then
     writeln('Status pelanggan : Member')
   else
     writeln('Status pelanggan : Bukan Member');
@@ -84,4 +84,5 @@ begin
   writeln;
 
   readln;
+
 end.
